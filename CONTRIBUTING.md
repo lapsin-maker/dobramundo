@@ -4,7 +4,7 @@ Use uma branch própria e descreva o problema e o comportamento final. Preserve 
 
 ## Ambiente e validação
 
-O pacote declara Python >=3.8; a matriz de CI da entrega cobre 3.8/3.12 quando executada, e o build desktop usa 3.12. Instale `requirements.txt` para teclado/mouse, `pytest`, `ruff` e `Pillow` para desenvolver/testar. Para webcam, `pip install -e ".[webcam]"`. Use um ambiente separado para o TSDK, que exige Python 3.14.
+O pacote declara Python >=3.8 e usa o pygame-ce, que tem pacotes prontos até o Python 3.15; a matriz de CI da entrega cobre 3.8/3.12 quando executada, e o build desktop usa 3.12. Instale `requirements.txt` para teclado/mouse, `pytest`, `ruff` e `Pillow` para desenvolver/testar. Para webcam, `pip install -e ".[webcam]"`. Use um ambiente separado para o TSDK, que exige Python 3.14.
 
 ```text
 python -m pytest -q

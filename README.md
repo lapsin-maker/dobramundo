@@ -46,7 +46,7 @@ A experiência deve ser acompanhada e ajustada à pessoa. Testes no computador n
 
 ## Para desenvolver
 
-O jogo usa Python e pygame; a webcam usa MediaPipe e OpenCV. O console fornece seu próprio rastreamento. [Instalação e contribuição](CONTRIBUTING.md) · [Arquitetura](docs/arquitetura.md) · [Ferramentas e testes](tools/README.md).
+O jogo usa Python e pygame-ce; a webcam usa MediaPipe e OpenCV. O console fornece seu próprio rastreamento. [Instalação e contribuição](CONTRIBUTING.md) · [Arquitetura](docs/arquitetura.md) · [Ferramentas e testes](tools/README.md).
 
 ```powershell
 python -m venv .venv

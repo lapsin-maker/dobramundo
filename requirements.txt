@@ -1,2 +1,3 @@
-# Jogo (Python 3.8 ou mais novo). Teclado e mouse funcionam só com o pygame.
-pygame>=2.5,<3
+# Jogo (Python 3.8 ou mais novo). Teclado e mouse funcionam só com o pygame-ce,
+# que tem pacotes prontos do Python 3.8 ao 3.15 (o pygame clássico para no 3.13).
+pygame-ce>=2.4,<3
