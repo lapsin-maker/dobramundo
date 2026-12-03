@@ -11,6 +11,6 @@ where py >nul 2>nul && (set PY=py -3) || (set PY=python)
 %PY% run_dobramundo.py
 if errorlevel 1 (
     echo.
-    echo O jogo encerrou com erro. Verifique se o Python 3.8 ou mais novo esta instalado.
+    echo O jogo encerrou com erro. Use o Python 3.8 a 3.15 ou o instalador da pagina de releases.
     pause
 )

@@ -456,7 +456,7 @@ O projeto mantém compatibilidade com Python 3.8, que é o piso de `requires-pyt
 - **Referências de design:** Star Fox 64, Subway Surfers, It Takes Two e Super Mario World
 - **Programação:** IA generativa (Gemini e Claude) apoiou a programação
 - **Sprint aquarelada:** implementação e integração com apoio do Codex; ilustrações geradas por IA, com [créditos e procedência](../assets/watercolor/CREDITOS.txt) e prompts em `assets/watercolor/generation*.json`
-- **Tecnologia:** Python, pygame, OpenCV e MediaPipe Pose
+- **Tecnologia:** Python, pygame (pygame-ce no Python 3.14 ou mais novo), OpenCV e MediaPipe Pose
 - **Música e efeitos:** Sintetizados pelo projeto
 - **Fontes:** Fredoka, Nunito e Patrick Hand (Google Fonts, licença OFL)
 - **Evento:** 3ª ExerGame JAM LARVA/UDESC 2026
@@ -480,4 +480,4 @@ O regulamento da 3ª ExerGame JAM LARVA (item 4.6) determina que o executável e
   - **Modelo de pose** (`assets/pose_model/pose_landmarker_lite.task`): Google MediaPipe, licença Apache 2.0. Vai só no executável; o cartucho do T-TEA não o inclui.
   - **Captura corporal:** adaptada do T-TEA 2.0 (LARVA/UDESC), nas condições do grupo de origem.
   - **Fontes** (`assets/fonts`): Fredoka, Nunito e Patrick Hand, do Google Fonts, sob a SIL Open Font License 1.1. Os textos das licenças estão em `assets/fonts/OFL-*.txt`.
-  - **Dependências** (pygame, numpy, OpenCV, MediaPipe e o runtime do T-TEA): cada uma com a sua licença. O executável inclui as bibliotecas do pygame (LGPL), do OpenCV e do MediaPipe (Apache 2.0) sem modificá-las.
+  - **Dependências** (pygame ou pygame-ce, numpy, OpenCV, MediaPipe e o runtime do T-TEA): cada uma com a sua licença. O executável inclui as bibliotecas do pygame (LGPL), do OpenCV e do MediaPipe (Apache 2.0) sem modificá-las.
