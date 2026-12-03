@@ -21,7 +21,8 @@ concurrency:
 jobs:
   testes:
     if: github.event_name != 'workflow_dispatch' || !inputs.linux_diagnostics
-    runs-on: ubuntu-latest
+    # ubuntu-latest passou ao 26.04, que não tem Python 3.8 no setup-python.
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
       matrix:

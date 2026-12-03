@@ -1,3 +1,5 @@
-# Jogo (Python 3.8 ou mais novo). Teclado e mouse funcionam só com o pygame-ce,
-# que tem pacotes prontos do Python 3.8 ao 3.15 (o pygame clássico para no 3.13).
-pygame-ce>=2.4,<3
+# Jogo (Python 3.8 ou mais novo). O pygame clássico só tem pacotes prontos até o
+# Python 3.13; do 3.14 em diante usa-se o pygame-ce, com o mesmo `import pygame`.
+# O pygame-ce desenha o negrito sintético mais largo, por isso fica só onde é preciso.
+pygame>=2.5,<3; python_version < "3.14"
+pygame-ce>=2.5,<3; python_version >= "3.14"

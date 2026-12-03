@@ -1,7 +1,7 @@
 @echo off
 chcp 65001 >nul
 cd /d "%~dp0"
-rem Roda o Dobramundo pelo codigo-fonte. Na primeira vez instala o pygame-ce e o
+rem Roda o Dobramundo pelo codigo-fonte. Na primeira vez instala o pygame e o
 rem controle pela webcam (MediaPipe e OpenCV); sem a webcam o jogo usa teclado e mouse.
 where py >nul 2>nul && (set PY=py -3) || (set PY=python)
 %PY% -c "import pygame" >nul 2>nul || (
